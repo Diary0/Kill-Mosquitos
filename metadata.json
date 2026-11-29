@@ -1,0 +1,6 @@
+{
+  "name": "Mahalle İstilası: Yaz Akşamı Kabusu",
+  "description": "Sıcak bir Türk mahallesinde yaz akşamı başlayan dev sivrisinek ve böcek istilasına karşı 16-bit piksel sanatı roguelike hayatta kalma oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
